@@ -29,3 +29,4 @@ class Test
 class Asd {
 	a = 123
 }
+// komment 234
