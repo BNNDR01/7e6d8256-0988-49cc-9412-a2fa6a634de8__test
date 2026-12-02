@@ -18,6 +18,8 @@ class Test
     Osszeadom(a=12,b=10) {
         console.log(`Ez egy összeadás ${a + b}`)
     }
+	
+	// Ez egy komment
     
     Add2Num = (a,b) => a + b;
 }
