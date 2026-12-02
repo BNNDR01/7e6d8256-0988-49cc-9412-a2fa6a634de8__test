@@ -22,4 +22,10 @@ class Test
 	// Ez egy komment
     
     Add2Num = (a,b) => a + b;
+
+	Echo = (str) => console.log(str)
+
+}
+class Asd {
+	a = 123
 }
