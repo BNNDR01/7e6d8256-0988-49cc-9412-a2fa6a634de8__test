@@ -23,3 +23,6 @@ class Test
     
     Add2Num = (a,b) => a + b;
 }
+class Asd {
+	a = 123
+}
